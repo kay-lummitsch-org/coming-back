@@ -158,6 +158,9 @@ build_markwayne()
 from build_coming_next import build_posts as build_coming_next_posts
 build_coming_next_posts()
 
+from build_curiosity import build as build_curiosity
+build_curiosity()
+
 from build_privacy import build as build_privacy
 build_privacy()
 
