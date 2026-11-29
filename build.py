@@ -177,18 +177,58 @@ from build_coming_next import build as build_coming_next
 build_coming_next()
 
 # Search discovery: regenerate alongside published HTML pages.
+# Each entry carries <lastmod> and the page's own hreflang alternates.
+import subprocess
 SITE_URL = 'https://kaylummitsch.com'
 SITEMAP_NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+XHTML_NS = 'http://www.w3.org/1999/xhtml'
 ET.register_namespace('', SITEMAP_NS)
-urlset = ET.Element(f'{{{SITEMAP_NS}}}urlset')
+ET.register_namespace('xhtml', XHTML_NS)
+DATE_RE = re.compile(r'article:published_time"\s+content="(\d{4}-\d{2}-\d{2})|<time[^>]*datetime="(\d{4}-\d{2}-\d{2})')
+ALT_RE = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"')
+
+def page_date(html):
+    """Newest article date stated on the page (published_time or <time>)."""
+    dates = [a or b for a, b in DATE_RE.findall(html)]
+    return max(dates) if dates else None
+
+def git_date(path):
+    """Last commit date of a page that has no article date."""
+    try:
+        out = subprocess.run(['git', 'log', '-1', '--format=%cs', '--', str(path)],
+                             capture_output=True, text=True, cwd=OUT.parent).stdout.strip()
+    except OSError:
+        out = ''
+    return out or None
+
+pages = []
 for published_page in sorted(OUT.rglob('index.html')):
+    html = published_page.read_text()
     # Future noindex pages should not be advertised to search engines.
-    if re.search(r'<meta\b[^>]*\bcontent=[\"\'][^\"\']*\bnoindex\b', published_page.read_text(), re.I):
+    if re.search(r'<meta\b[^>]*\bcontent=[\"\'][^\"\']*\bnoindex\b', html, re.I):
         continue
     relative = published_page.parent.relative_to(OUT).as_posix()
     route = '/' if relative == '.' else f'/{relative}/'
+    is_article = route.startswith(('/writing/', '/de/artikel/')) and route not in ('/writing/',)
+    pages.append({'route': route, 'html': html, 'path': published_page,
+                  'date': page_date(html) if is_article else None,
+                  'alts': ALT_RE.findall(html)})
+
+# Overviews and home pages change whenever a new article appears.
+newest = max((p['date'] for p in pages if p['date']), default=None)
+for page in pages:
+    if not page['date']:
+        listing = page['route'] in ('/', '/de/', '/writing/', '/de/beitraege/')
+        page['date'] = newest if listing else git_date(page['path'])
+
+urlset = ET.Element(f'{{{SITEMAP_NS}}}urlset')
+for page in pages:
     url = ET.SubElement(urlset, f'{{{SITEMAP_NS}}}url')
-    ET.SubElement(url, f'{{{SITEMAP_NS}}}loc').text = SITE_URL + route
+    ET.SubElement(url, f'{{{SITEMAP_NS}}}loc').text = SITE_URL + page['route']
+    if page['date']:
+        ET.SubElement(url, f'{{{SITEMAP_NS}}}lastmod').text = page['date']
+    for lang, href in page['alts']:
+        ET.SubElement(url, f'{{{XHTML_NS}}}link', rel='alternate', hreflang=lang, href=href)
 ET.indent(urlset, space='  ')
 ET.ElementTree(urlset).write(OUT/'sitemap.xml', encoding='utf-8', xml_declaration=True)
 (OUT/'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n')

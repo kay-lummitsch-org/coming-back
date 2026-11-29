@@ -80,6 +80,7 @@ def build():
         note = f'<p class="archive-note">{html.escape(NOTE[lang])}</p>'
         s = re.sub(r'<div class="article-text">.*?</div>(?:<div class="article-end">.*?</div><p class="archive-note">.*?</p>)?',
                    lambda m: f'<div class="article-text">{rich}</div>{SIGN}{note}', s, count=1, flags=re.S)
+        s = re.sub(r'(property="article:published_time" content=")\d{4}-\d{2}-\d{2}', rf'\g<1>{PUBLISHED}', s)
         page.write_text(s)
     print('Generated Why AI Adoption Starts With Curiosity EN/DE.')
 
