@@ -1,117 +1,243 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kaylummitsch.com/booklets/the-digital-journeymen/</loc>
+    <lastmod>2026-11-23</lastmod>
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/artikel/100-prozent-kay/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/100-percent-kay/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/100-prozent-kay/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/100-percent-kay/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/artikel/als-naechstes/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/coming-next/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/als-naechstes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/coming-next/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/artikel/apis-muessen-nicht-mehr-sexy-sein/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/apis-no-longer-need-to-be-sexy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/apis-muessen-nicht-mehr-sexy-sein/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/apis-no-longer-need-to-be-sexy/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/artikel/armer-markwayne/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/poor-markwayne/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/armer-markwayne/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/poor-markwayne/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/artikel/bis-die-katze-springt/</loc>
+    <lastmod>2026-10-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/until-the-cat-jumps/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/bis-die-katze-springt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/until-the-cat-jumps/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/artikel/herzlichen-glueckwunsch-deine-schuld/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/congratulations-its-your-fault/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/herzlichen-glueckwunsch-deine-schuld/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/congratulations-its-your-fault/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/artikel/menschenbild/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/on-how-we-see-people/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/menschenbild/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/on-how-we-see-people/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/artikel/sechzig-werden/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/turning-sixty/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/sechzig-werden/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/turning-sixty/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/artikel/warum-ai-adoption-mit-neugier-beginnt/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/why-ai-adoption-starts-with-curiosity/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/warum-ai-adoption-mit-neugier-beginnt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/why-ai-adoption-starts-with-curiosity/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/artikel/wer-braucht-ein-meeting/</loc>
+    <lastmod>2026-10-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/who-needs-a-meeting/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/wer-braucht-ein-meeting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/who-needs-a-meeting/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/beitraege/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/beitraege/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/datenschutz/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/privacy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/datenschutz/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/privacy/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/interview-rides/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/interview-rides/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/interview-rides/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/november/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/november/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/november/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/november/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/interview-rides/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/interview-rides/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/interview-rides/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/november/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/november/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/november/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/november/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/privacy/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/privacy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/datenschutz/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/privacy/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/100-percent-kay/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/100-percent-kay/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/100-prozent-kay/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/100-percent-kay/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/apis-no-longer-need-to-be-sexy/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/apis-no-longer-need-to-be-sexy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/apis-muessen-nicht-mehr-sexy-sein/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/apis-no-longer-need-to-be-sexy/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/coming-next/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/coming-next/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/als-naechstes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/coming-next/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/congratulations-its-your-fault/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/congratulations-its-your-fault/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/herzlichen-glueckwunsch-deine-schuld/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/congratulations-its-your-fault/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/beitraege/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/on-how-we-see-people/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/on-how-we-see-people/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/menschenbild/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/on-how-we-see-people/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/poor-markwayne/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/poor-markwayne/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/armer-markwayne/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/poor-markwayne/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/rethink-your-pretzel/</loc>
+    <lastmod>2026-10-14</lastmod>
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/the-dunning-kruger-approximation/</loc>
+    <lastmod>2026-10-11</lastmod>
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/the-promise/</loc>
+    <lastmod>2026-10-11</lastmod>
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/tuesday-1017/</loc>
+    <lastmod>2026-10-11</lastmod>
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/turning-sixty/</loc>
+    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/turning-sixty/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/sechzig-werden/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/turning-sixty/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/undercover-kay/</loc>
+    <lastmod>2026-10-13</lastmod>
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/until-the-cat-jumps/</loc>
+    <lastmod>2026-10-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/until-the-cat-jumps/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/bis-die-katze-springt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/until-the-cat-jumps/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/who-needs-a-meeting/</loc>
+    <lastmod>2026-10-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/who-needs-a-meeting/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/wer-braucht-ein-meeting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/who-needs-a-meeting/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/why-ai-adoption-starts-with-curiosity/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/why-ai-adoption-starts-with-curiosity/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/warum-ai-adoption-mit-neugier-beginnt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/why-ai-adoption-starts-with-curiosity/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/workarounder/</loc>
+    <lastmod>2026-10-11</lastmod>
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/your-most-wasted-resource-is-human/</loc>
+    <lastmod>2026-10-11</lastmod>
   </url>
 </urlset>
