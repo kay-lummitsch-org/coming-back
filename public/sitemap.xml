@@ -40,6 +40,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/until-the-cat-jumps/" />
   </url>
   <url>
+    <loc>https://kaylummitsch.com/de/artikel/eine-neue-denkweise-kann-man-nicht-installieren/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/you-cant-install-a-new-way-of-thinking/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/eine-neue-denkweise-kann-man-nicht-installieren/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/you-cant-install-a-new-way-of-thinking/" />
+  </url>
+  <url>
     <loc>https://kaylummitsch.com/de/artikel/herzlichen-glueckwunsch-deine-schuld/</loc>
     <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/congratulations-its-your-fault/" />
@@ -76,7 +83,7 @@
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/beitraege/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/beitraege/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/" />
@@ -90,7 +97,7 @@
   </url>
   <url>
     <loc>https://kaylummitsch.com/de/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/" />
@@ -110,7 +117,7 @@
   </url>
   <url>
     <loc>https://kaylummitsch.com/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/" />
@@ -165,7 +172,7 @@
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/beitraege/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/" />
@@ -235,6 +242,13 @@
   <url>
     <loc>https://kaylummitsch.com/writing/workarounder/</loc>
     <lastmod>2026-10-11</lastmod>
+  </url>
+  <url>
+    <loc>https://kaylummitsch.com/writing/you-cant-install-a-new-way-of-thinking/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kaylummitsch.com/writing/you-cant-install-a-new-way-of-thinking/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://kaylummitsch.com/de/artikel/eine-neue-denkweise-kann-man-nicht-installieren/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kaylummitsch.com/writing/you-cant-install-a-new-way-of-thinking/" />
   </url>
   <url>
     <loc>https://kaylummitsch.com/writing/your-most-wasted-resource-is-human/</loc>
