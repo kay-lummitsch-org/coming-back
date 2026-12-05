@@ -14,7 +14,7 @@ OUT = ROOT / 'public'
 EN = '/writing/you-cant-install-a-new-way-of-thinking/'
 DE = '/de/artikel/eine-neue-denkweise-kann-man-nicht-installieren/'
 IMAGE = 'thinking-leaves-the-skull.webp'
-PUBLISHED = '2026-12-08'
+PUBLISHED = '2026-12-05'
 
 TITLE = {
     'en': 'You Can’t Install a New Way of Thinking',
@@ -32,7 +32,7 @@ COPY = {
         caption='Thinking leaves the skull: biology worked in millions of years, AI moves in months.',
         eyebrow='ARTICLE',
         back='All posts &amp; articles',
-        date=f'Published on this site: <time datetime="{PUBLISHED}">8 December 2026</time>',
+        date=f'Published on this site: <time datetime="{PUBLISHED}">5 December 2026</time>',
         meta='Article',
         read='Read the article →',
     ),
@@ -42,7 +42,7 @@ COPY = {
         caption='Das Denken verlässt den Schädel: Die Biologie arbeitete in Millionen Jahren, AI bewegt sich in Monaten.',
         eyebrow='ARTIKEL',
         back='Alle Posts &amp; Artikel',
-        date=f'Auf dieser Website seit: <time datetime="{PUBLISHED}">8. Dezember 2026</time>',
+        date=f'Auf dieser Website seit: <time datetime="{PUBLISHED}">5. Dezember 2026</time>',
         meta='Artikel',
         read='Auf Deutsch lesen →',
     ),
