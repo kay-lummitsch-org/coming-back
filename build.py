@@ -161,6 +161,9 @@ build_coming_next_posts()
 from build_curiosity import build as build_curiosity
 build_curiosity()
 
+from build_thinking import build as build_thinking
+build_thinking()
+
 from build_privacy import build as build_privacy
 build_privacy()
 
