@@ -36,7 +36,7 @@ Die Ringe
 
 Legt man diese Zeitachse in meine alte 2×2-Matrix, wird daraus eine Reihe von Ringen. Entwicklung wächst von der Mitte nach aussen, und AI ist der bisher äusserste Ring.
 
-Jeder Ring reicht in alle vier Felder: Mind, Brain, Culture, Systems. Aber sie wachsen nicht gleich schnell. Aussen verändert sich heute alles in Monaten. Innen bewegen wir uns immer noch in menschlichem Tempo.
+Jeder Ring reicht in alle vier Felder: Mind, Behaviour, Culture, Systems. Aber sie wachsen nicht gleich schnell. Die rechte Seite – was wir tun und die Systeme, die wir nutzen – verändert sich heute in Monaten. Die linke Seite – unser Mindset und unsere Kultur – bewegt sich immer noch in menschlichem Tempo.
 
 Innen und aussen, ich und wir. Jeder Ring reicht in alle vier Felder – aber sie wachsen nicht gleich schnell.Was passiert, wenn jemand, der noch in «Web» denkt, AI bekommt
 
