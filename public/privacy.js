@@ -5,11 +5,11 @@
   const maxAge = 180 * 24 * 60 * 60 * 1000;
   const text = de ? {
     title:'Du entscheidest.', body:'Diese Website funktioniert auch ohne Besuchsstatistik. Wenn Du zustimmst, nutzen wir Cloudflare Web Analytics, um Seitenaufrufe, Herkunftsverweise und Ladezeiten auszuwerten – ohne Analyse-Cookies.',
-    extra:'Das externe Newsletter-Formular laden wir erst, wenn Du es öffnest. Deine Auswahl kannst Du jederzeit unter „Datenschutz & Einstellungen“ ändern.',
+    extra:'Deine Auswahl kannst Du jederzeit unter „Datenschutz & Einstellungen“ ändern.',
     no:'Nur notwendige Funktionen', yes:'Statistik erlauben', more:'Mehr zum Datenschutz', settings:'Datenschutz & Einstellungen', off:'Statistik deaktivieren', close:'Schliessen', onState:'Statistik ist erlaubt.', offState:'Statistik ist deaktiviert.', revoke:'Beim Deaktivieren wird die Seite neu geladen, damit der Messcode nicht weiterläuft.'
   } : {
     title:'Your choice.', body:'This website works without visitor analytics. If you agree, we use Cloudflare Web Analytics to measure page views, referral sources and loading times – without analytics cookies.',
-    extra:'We only load the external newsletter form when you choose to open it. You can change your choice at any time under “Privacy & settings”.',
+    extra:'You can change your choice at any time under “Privacy & settings”.',
     no:'Necessary functions only', yes:'Allow analytics', more:'More about privacy', settings:'Privacy & settings', off:'Disable analytics', close:'Close', onState:'Analytics is allowed.', offState:'Analytics is disabled.', revoke:'Disabling analytics reloads this page so the measurement script stops running.'
   };
   let choice = null;
@@ -47,19 +47,6 @@
     dialog.querySelector('[data-status]').textContent = choice === true ? text.onState : text.offState;
     dialog.querySelector('[data-choice="yes"]').disabled = choice === true;
     dialog.showModal();
-  }));
-  document.querySelectorAll('[data-newsletter-open]').forEach(button=>button.addEventListener('click',()=>{
-    const container = button.closest('.subscription-form');
-    const field = document.createElement('div'); field.className='sender-form-field'; field.dataset.senderFormId='epYyZ1'; container.appendChild(field);
-    button.disabled = true;
-    window.Sender = 'sender';
-    window.sender = window.sender || function(){(window.sender.q=window.sender.q||[]).push(arguments);};
-    window.sender.l=Date.now();
-    window.sender.on=function(event,callback){window.sender.listeners=window.sender.listeners||{};(window.sender.listeners[event]=window.sender.listeners[event]||[]).push(callback);};
-    if (!document.querySelector('script[data-kay-sender]')) {
-      const script=document.createElement('script'); script.async=true; script.src='https://cdn.sender.net/accounts_resources/universal.js'; script.dataset.kaySender='true'; document.head.appendChild(script);
-      window.sender('17c1f235ed7798');
-    }
   }));
   window.addEventListener('storage', event => {
     if (event.key !== key && event.key !== null) return;
