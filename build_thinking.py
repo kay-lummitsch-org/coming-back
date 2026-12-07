@@ -13,7 +13,7 @@ ROOT = Path(__file__).parent
 OUT = ROOT / 'public'
 EN = '/writing/you-cant-install-a-new-way-of-thinking/'
 DE = '/de/artikel/eine-neue-denkweise-kann-man-nicht-installieren/'
-IMAGE = 'thinking-leaves-the-skull.webp'
+IMAGE = 'thinking-leaves-the-skull-wide.webp'
 PUBLISHED = '2026-12-05'
 
 TITLE = {
@@ -68,7 +68,7 @@ def write_sources():
 
 def build():
     write_sources()
-    build_post(EN, DE, IMAGE, 'thinking', COPY, width=1080, height=1350, deck=True)
+    build_post(EN, DE, IMAGE, 'thinking', COPY, width=1920, height=1080, deck=True)
     for lang, route in [('en', EN), ('de', DE)]:
         page = OUT / route.strip('/') / 'index.html'
         s = page.read_text()
