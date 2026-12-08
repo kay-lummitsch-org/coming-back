@@ -1,0 +1,63 @@
+The Book I Was Allowed to Read
+
+What Carl Friedrich von Weizsäcker taught me about AI, almost fifty years early.
+
+I was about twelve when my father handed me Ulysses. Not the Greek one. James Joyce. I’m still fighting with Odysseus today.
+
+My father, who died three years ago, taught me the power of language. And for him, there were only two kinds of books: real literature, and trash. Nothing in between. Trash never made it into our house. Whatever I read, he had a comment ready. Usually not a kind one.
+
+There was one book I was allowed to read without a single snide remark: Der Garten des Menschlichen (published in English as The Ambivalence of Progress) by Carl Friedrich von Weizsäcker, physicist and philosopher. It fascinated me back then. It fascinates me even more today, because I think it describes exactly what is happening with AI.
+
+And it names the real danger in an upheaval this deep. The danger isn’t that AI fails. It’s that it succeeds, and we only notice later what that success has prevented.
+
+What Weizsäcker saw
+
+Weizsäcker called it the ambivalence of progress. His definition, in my own translation: ambivalence is the experience that, precisely when we have reached what we were striving for, we discover it wasn’t really what we wanted. Perhaps it was even its prevention.
+
+That’s not the usual “progress has good and bad sides”. It’s much sharper. The success itself turns against its own goal. Not by accident, not by misuse. From the inside.
+
+In 1980 he put it even more bluntly: science itself has not grown up.
+
+Getting what we wanted
+
+Look at AI through his eyes.
+
+We wanted to save time. AI saves us hours. And those hours fill up with more output, more meetings, more messages. Nobody I know has more time.
+
+We wanted knowledge for everyone. Today any AI summarises Ulysses in three sentences. But the summary is knowing about the book, not reading it. The struggle was the point. That’s where the growing happened.
+
+We wanted to communicate better. Now machines write emails that other machines summarise. Everybody sends, nobody reads.
+
+We wanted to free people from routine work. But routine was where many of us learned the craft. Where do the next experts come from, if nobody has to go through the basics anymore?
+
+None of this is an argument against AI. It’s Weizsäcker: the goal reached, and in the reaching, the goal prevented.
+
+In or out
+
+In my father’s house, there was only one bookshelf. Real literature came in. Trash stayed outside the door.
+
+AI is being judged exactly the same way right now. Either it comes in: salvation, productivity, the future. Or it stays out: hype, job killer, the end of thinking. Most debates are about which it is.
+
+Weizsäcker doesn’t let you decide at the door. Ambivalence means both at once, in the same thing. The tool that helps me think is the same tool that can stop me thinking. I use AI every day, and I feel both.
+
+And I’ll go further. I believe AI can help answer humanity’s biggest questions, maybe even whether we survive at all. On our own, we’re simply too stupid for that. But that’s exactly where the ambivalence bites hardest. The answers may come. Whether we’re grown up enough to act on them is a different question.
+
+Holding both is uncomfortable. It’s also the only honest position I know.
+
+Living with the ambivalence
+
+So what do we do with it?
+
+Ask what it prevents. Before every rollout, ask two questions, not one. What do we want this to achieve? And what could it prevent, once it works?
+
+Keep the struggle where it matters. Some things must stay hard, because the struggle is the learning. Writing your own first draft. Thinking a problem through before you ask. Letting juniors do the basics before they delegate them.
+
+Grow up. Weizsäcker said science hadn’t grown up. Neither have we, when it comes to AI. AI is not the goal. It’s the occasion to finally grow up, as individuals and as organisations.
+
+Still fighting with Odysseus
+
+My father gave me the power of language. And he let me read the one book that taught me not to sort the world into in and out.
+
+His door was strict. I know where that came from. And he was wonderful, in his own way.
+
+I still haven’t won my fight with Odysseus. Maybe that’s the point. Some journeys aren’t meant to be summarised.
