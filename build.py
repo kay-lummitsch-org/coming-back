@@ -164,6 +164,9 @@ build_curiosity()
 from build_thinking import build as build_thinking
 build_thinking()
 
+from build_december import build as build_december
+build_december()
+
 from build_privacy import build as build_privacy
 build_privacy()
 
