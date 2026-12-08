@@ -10,7 +10,7 @@ Das Bild war eine 2×2-Matrix. Innen und aussen. Ich und wir.
 
 Aussen: Technologie, Plattformen, Prozesse, Organigramme. Die Dinge, die man kaufen, bauen und ausrollen kann. Innen: wie Menschen denken, was sie glauben, was ein Team stillschweigend für normal hält.
 
-Meine These war einfach. Wenn sich nur das Aussen verändert, verändert sich nichts.
+Meine These war einfach. Wenn sich nur ein Feld verändert, ziehen die anderen drei nicht mit. Sie halten sogar dagegen.
 
 Damals ging es um APIs. Die Reaktionen waren immer dieselben. «Das geht uns nichts an.» «Wir sind wegen der Technik hier.» Und mehr als einmal dieser Blick, der sagt: Der spinnt.
 

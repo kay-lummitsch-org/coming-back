@@ -10,7 +10,7 @@ The picture was a 2×2. Inside and outside. Me and us.
 
 Outside: technology, platforms, processes, org charts. The things you can buy, build and roll out. Inside: how people think, what they believe, what a team quietly agrees is normal.
 
-My point was simple. If only the outside changes, nothing changes.
+My point was simple. If only one field changes, the other three don’t follow. They push back.
 
 Back then I was talking about APIs. The reactions were always the same. “That’s not our business.” “We’re here for the technology.” And more than once, that look that says: he’s crazy.
 
